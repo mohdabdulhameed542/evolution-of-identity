@@ -2,7 +2,7 @@
 
 This era covers the directory and certificate standards, the Kerberos ticket protocol, LDAP and RADIUS. Authentication here happens inside one administrative domain, against a server the organization runs.
 
-## Core idea: Kerberos ticket exchange
+## Kerberos ticket exchange
 
 The client proves who it is to an authentication server once, receives a ticket-granting ticket, and uses it to obtain tickets for individual services. The diagram is a simplified illustration of the exchange specified in [RFC 4120](https://www.rfc-editor.org/rfc/rfc4120), not a full message listing.
 
@@ -34,6 +34,6 @@ sequenceDiagram
 - June 2006: [RFC 4510](https://www.rfc-editor.org/rfc/rfc4510), LDAP Technical Specification Road Map. It lists RFC 2251 among the obsoleted LDAP RFCs.
 - May 2008: [RFC 5280](https://www.rfc-editor.org/rfc/rfc5280), Internet X.509 PKI Certificate and CRL Profile. It records that X.509 first appeared in 1988 as part of X.500, v2 followed in 1993, and basic v3 was completed in June 1996.
 
-## What the next era addressed
+## Where it led
 
-The standards above authenticate a user to a server in the same domain. The federation era moves to sign-in across organizational boundaries: [SAML 1.0 was approved as an OASIS Standard on 1 November 2002](https://www.oasis-open.org/standard/samlv1-0/), then [SAML 2.0 on 1 March 2005](https://www.oasis-open.org/standard/saml/), followed by [OpenID Authentication 2.0 on 5 December 2007](https://openid.net/specs/openid-authentication-2_0.html) and [OpenID Connect Core 1.0 on 25 February 2014](https://openid.net/specs/openid-connect-core-1_0-final.html). See [02-federation.md](02-federation.md).
+Every standard above assumes the user and the server share one administrative domain. Sign-in across organizational boundaries began with [SAML 1.0 on 1 November 2002](https://www.oasis-open.org/standard/samlv1-0/). See [02-federation.md](02-federation.md).

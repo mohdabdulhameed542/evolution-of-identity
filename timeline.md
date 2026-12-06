@@ -27,18 +27,21 @@ timeline
          : RFC 7636 PKCE
          : RFC 7643 SCIM Core Schema
          : RFC 7644 SCIM Protocol
-    2018 : SPIFFE accepted into CNCF
-         : SPIRE accepted into CNCF
+    2017 : FIDO UAF 1.1 Proposed Standard
+         : NIST SP 800-63-3
+    2018 : SPIFFE and SPIRE accepted into CNCF
     2019 : FIDO2 WebAuthn Level 1 W3C Recommendation
          : RFC 8628 device authorization grant
-    2020 : SPIFFE entered CNCF incubation
-         : SPIRE entered CNCF incubation
-    2022 : Passkeys Apple Google and Microsoft commit to expanded FIDO support
-         : SPIRE graduated from CNCF incubation
-         : SPIFFE graduated from CNCF incubation
+    2020 : RFC 8693 OAuth 2.0 token exchange
+         : SPIFFE and SPIRE entered CNCF incubation
+         : FIDO UAF 1.2 Proposed Standard
+    2021 : CTAP 2.1 Proposed Standard
+    2022 : Passkey commitment by Apple Google Microsoft
+         : SPIFFE and SPIRE graduated from CNCF
     2023 : RFC 9449 DPoP
          : OpenID Connect Core 1.0 Final with errata set 2
-    2025 : MCP authorization revision dated March 26
+    2025 : RFC 9700 OAuth 2.0 security best current practice
+         : MCP authorization revision dated March 26
          : RFC 9728 protected resource metadata
          : MCP authorization revision dated June 18
          : NIST SP 800-63 Revision 4 final
@@ -60,7 +63,7 @@ timeline
 | 2000-06 | RFC 2865 RADIUS | Replaced RFC 2138 as the RADIUS specification. | [RFC 2865](https://www.rfc-editor.org/rfc/rfc2865) |
 | 2002-11-01 | SAML 1.0 approved | First SAML release to reach OASIS Standard, 28 months before SAML 2.0. | [OASIS SAML v1.0](https://www.oasis-open.org/standard/samlv1-0/) |
 | 2005-03-01 | SAML 2.0 approved | Basis of the SP-initiated redirect flow described in Era 2. | [OASIS SAML](https://www.oasis-open.org/standard/saml/) |
-| 2005-07 | RFC 4120 Kerberos V5 | Replaced RFC 1510 as the Kerberos V5 specification. | [RFC 4120](https://www.rfc-editor.org/rfc/rfc4120) |
+| 2005-07 | RFC 4120 Kerberos V5 | Clarified parts of RFC 1510 that needed fuller explanation. | [RFC 4120](https://www.rfc-editor.org/rfc/rfc4120) |
 | 2005-12 | RFC 4226 HOTP | Counter-driven one-time codes, which TOTP later tied to the clock. | [RFC 4226](https://www.rfc-editor.org/rfc/rfc4226) |
 | 2006-06 | RFC 4510 LDAP road map | Lists which RFCs make up LDAP version 3, retiring RFC 2251 among others. | [RFC 4510](https://www.rfc-editor.org/rfc/rfc4510) |
 | 2007-12-05 | OpenID Authentication 2.0 Final | Final OpenID 2.0 protocol, six years ahead of OpenID Connect. | [OpenID Authentication 2.0](https://openid.net/specs/openid-authentication-2_0.html) |
@@ -75,21 +78,24 @@ timeline
 | 2015-09 | RFC 7636 PKCE | Stops an intercepted authorization code from being redeemed by an attacker. | [RFC 7636](https://www.rfc-editor.org/rfc/rfc7636) |
 | 2015-09 | RFC 7643 SCIM Core Schema | Common user and group schema for provisioning across domains. | [RFC 7643](https://www.rfc-editor.org/rfc/rfc7643) |
 | 2015-09 | RFC 7644 SCIM Protocol | REST operations for creating and updating users across domains. | [RFC 7644](https://www.rfc-editor.org/rfc/rfc7644) |
-| 2018-03-29 | SPIFFE accepted into CNCF | Open standards for identifying software systems with SVIDs. | [CNCF SPIFFE](https://www.cncf.io/projects/spiffe/) |
-| 2018-03-29 | SPIRE accepted into CNCF | Joined the CNCF on the same day as SPIFFE. | [CNCF SPIRE](https://www.cncf.io/projects/spire/) |
+| 2017-02-02 | FIDO UAF 1.1 Proposed Standard | Second FIDO protocol family beside U2F, identifier ps-20170202. | [FIDO Alliance specifications](https://fidoalliance.org/specifications/download/) |
+| 2017-06 | NIST SP 800-63-3 | Previous generation of the NIST guidelines; withdrawn in August 2025 for Revision 4. | [NIST SP 800-63-3](https://csrc.nist.gov/pubs/sp/800/63/3/upd2/final) |
+| 2018-03-29 | SPIFFE and SPIRE accepted into CNCF | Gave the SPIFFE identity standards and the SPIRE implementation a vendor-neutral home. | [CNCF SPIFFE](https://www.cncf.io/projects/spiffe/) |
 | 2019-03-04 | FIDO2 WebAuthn Level 1 W3C Recommendation | Browser API for origin-bound credentials; the web half of FIDO2 alongside CTAP. | [W3C WebAuthn press release](https://www.w3.org/2019/03/pressrelease-webauthn-rec.html.en) |
 | 2019-08 | RFC 8628 device authorization grant | Sign-in for devices without a browser or keyboard. | [RFC 8628](https://www.rfc-editor.org/rfc/rfc8628) |
-| 2020-06-22 | SPIFFE entered CNCF incubation | Moved up from initial acceptance to the incubating stage. | [CNCF SPIFFE](https://www.cncf.io/projects/spiffe/) |
-| 2020-06-22 | SPIRE entered CNCF incubation | Incubating on the same date as SPIFFE. | [CNCF SPIRE](https://www.cncf.io/projects/spire/) |
-| 2022-05-05 | Passkeys Apple Google and Microsoft commit to expanded FIDO support | Platform vendors backed multi-device FIDO credentials, called passkeys by some. | [FIDO Alliance announcement](https://fidoalliance.org/apple-google-and-microsoft-commit-to-expanded-support-for-fido-standard-to-accelerate-availability-of-passwordless-sign-ins/) |
-| 2022-08-22 | SPIRE graduated from CNCF incubation | Graduation date on the SPIRE page, one day before the SPIFFE page's. | [CNCF SPIRE](https://www.cncf.io/projects/spire/) |
-| 2022-08-23 | SPIFFE graduated from CNCF incubation | Graduation date on the SPIFFE page, one day after the SPIRE page's. | [CNCF SPIFFE](https://www.cncf.io/projects/spiffe/) |
+| 2020-01 | RFC 8693 OAuth 2.0 token exchange | Standard way to swap one security token for another, with delegation and impersonation. | [RFC 8693](https://www.rfc-editor.org/rfc/rfc8693) |
+| 2020-06-22 | SPIFFE and SPIRE entered CNCF incubation | Both projects moved up a maturity stage two years after acceptance. | [CNCF SPIFFE](https://www.cncf.io/projects/spiffe/) |
+| 2020-10-20 | FIDO UAF 1.2 Proposed Standard | Later UAF release, identifier ps-20201020. | [FIDO Alliance specifications](https://fidoalliance.org/specifications/download/) |
+| 2021-06-15 | CTAP 2.1 Proposed Standard | Authenticator protocol that pairs with WebAuthn in FIDO2, identifier ps-20210615. | [FIDO Alliance specifications](https://fidoalliance.org/specifications/download/) |
+| 2022-05-05 | Passkey commitment by Apple Google Microsoft | Platform vendors backed multi-device FIDO credentials, called passkeys by some. | [FIDO Alliance announcement](https://fidoalliance.org/apple-google-and-microsoft-commit-to-expanded-support-for-fido-standard-to-accelerate-availability-of-passwordless-sign-ins/) |
+| 2022-08 | SPIFFE and SPIRE graduated from CNCF | Both projects reached the graduated stage four years after acceptance. | [CNCF SPIFFE](https://www.cncf.io/projects/spiffe/) |
 | 2023-09 | RFC 9449 DPoP | Binds access tokens to a client key so stolen tokens cannot be replayed. | [RFC 9449](https://www.rfc-editor.org/rfc/rfc9449) |
-| 2023-12-15 | OpenID Connect Core 1.0 Final with errata set 2 | Core text incorporating the second errata set. | [OpenID Connect Core with errata](https://openid.net/specs/openid-connect-core-1_0.html) |
+| 2023-12-15 | OpenID Connect Core 1.0 Final with errata set 2 | Third published Core text, following errata set 1 in November 2014. | [OpenID Connect Core with errata](https://openid.net/specs/openid-connect-core-1_0.html) |
+| 2025-01 | RFC 9700 OAuth 2.0 security best current practice | BCP 240; updates the security advice in RFCs 6749, 6750 and 6819. | [RFC 9700](https://www.rfc-editor.org/rfc/rfc9700) |
 | 2025-03-26 | MCP authorization revision dated March 26 | Authorization became optional, with OAuth 2.1 draft 12 when used. | [MCP authorization 2025-03-26](https://modelcontextprotocol.io/specification/2025-03-26/basic/authorization) |
 | 2025-04 | RFC 9728 protected resource metadata | Lets a resource server advertise which authorization servers it trusts. | [RFC 9728](https://www.rfc-editor.org/rfc/rfc9728) |
 | 2025-06-18 | MCP authorization revision dated June 18 | MCP servers became OAuth resource servers. | [MCP authorization 2025-06-18](https://modelcontextprotocol.io/specification/2025-06-18/basic/authorization) |
-| 2025-07 | NIST SP 800-63 Revision 4 final | Revision of the NIST digital identity guidelines suite. | [NIST SP 800-63 Revision 4](https://pages.nist.gov/800-63-4/) |
+| 2025-07 | NIST SP 800-63 Revision 4 final | Adds syncable authenticators such as synced passkeys and wallet-based federation. | [NIST SP 800-63 Revision 4](https://pages.nist.gov/800-63-4/) |
 | 2025-07-31 | NIST SP 800-63B-4 final | Authenticator volume; supersedes the 2020 edition of SP 800-63B. | [NIST SP 800-63B-4](https://csrc.nist.gov/pubs/sp/800/63/b/4/final) |
 | 2025-11-25 | MCP authorization revision dated November 25 | Added client ID metadata documents; dynamic registration became optional. | [MCP authorization 2025-11-25](https://modelcontextprotocol.io/specification/2025-11-25/basic/authorization) |
 | 2026-07-28 | MCP specification revision dated July 28 | Current revision as of 2026-12; requests carry their own version. | [MCP versioning](https://modelcontextprotocol.io/specification/versioning) |

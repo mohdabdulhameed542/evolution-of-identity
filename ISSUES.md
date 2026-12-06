@@ -24,17 +24,17 @@
 - The diagram and table contain matching entries, and the row cites that source.
 - If no Microsoft page dates the launch, leave the timeline unchanged and record the research in the issue.
 
-## Date the FIDO UAF specification
+## Find a primary source for OpenID 1.0
 
 **Labels:** `good first issue`, `documentation`
 
-**Description:** The timeline covers U2F but not UAF. Find a FIDO Alliance page that states a UAF 1.0 publication or approval date, and add the milestone.
+**Description:** The timeline starts OpenID at version 2.0. Find an OpenID Foundation or original specification page that dates OpenID 1.0, and add the milestone.
 
 **Acceptance criteria:**
 
-- A FIDO Alliance page names UAF and gives the date.
-- The diagram and table contain matching entries, and the row cites that page.
-- If no page dates it, leave the timeline unchanged and record the research in the issue.
+- The source names OpenID 1.0 and gives the date.
+- The diagram and table contain matching entries, and the row cites that source.
+- If the source does not date it, leave the timeline unchanged and record the research in the issue.
 
 ## Draw a RADIUS exchange
 

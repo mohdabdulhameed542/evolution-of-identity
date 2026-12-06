@@ -8,9 +8,7 @@ Include what you found, how to reproduce it, and the impact you expect. You shou
 
 ## Scope
 
-In scope: code, scripts, templates and detection content in this repository.
-
-Out of scope: vulnerabilities in Microsoft, Okta, Google Cloud, AWS or other vendor services. Report those to the vendor.
+This repository contains documentation only. Factual errors, wrong dates and broken links are not security issues; report them through public issues. Use private reporting for anything that could harm a reader, such as a malicious link or embedded script.
 
 ## Supported versions
 

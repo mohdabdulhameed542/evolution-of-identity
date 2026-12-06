@@ -25,6 +25,6 @@ A cited timeline of how digital identity and authentication changed, from networ
 
 ## Scope
 
-Items still changing are marked "as of 2026-12" in the timeline. Not covered: CTSS passwords, early Unix password hashing, Active Directory with Windows 2000, OpenID 1.0 and FIDO UAF. Open research on some of these is in [ISSUES.md](ISSUES.md).
+Items still changing are marked "as of 2026-12" in the timeline. Not covered: CTSS passwords, early Unix password hashing, Active Directory with Windows 2000 and OpenID 1.0. Open research on some of these is in [ISSUES.md](ISSUES.md).
 
 To correct a date or claim, open an issue or pull request with the official page that states it.

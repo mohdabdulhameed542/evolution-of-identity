@@ -1,10 +1,10 @@
-# Era 5: Workload and agent identity
+# Era 5: workload and agent identity
 
 Identity extended from people to software. Workloads got cryptographic identities and token exchange between trust domains, and AI agent tooling started adopting OAuth resource-server patterns. This page covers SPIFFE and SPIRE, workload identity federation, protected resource metadata, MCP authorization revisions and Microsoft Entra Agent ID.
 
 ## Workload identity federation
 
-A workload holds a token from an external identity provider and exchanges it for an access token from another provider. The [Microsoft Entra documentation](https://learn.microsoft.com/en-us/entra/workload-id/workload-identity-federation) describes trusting tokens from an external identity provider, such as GitHub Actions, Kubernetes or SPIFFE and SPIRE, and exchanging them for Microsoft access tokens. The diagram is a generic illustration of that exchange.
+A workload holds a token from an external identity provider and exchanges it for an access token from another provider. [RFC 8693](https://www.rfc-editor.org/rfc/rfc8693), OAuth 2.0 Token Exchange, standardises that request for tokens, including delegation and impersonation. The [Microsoft Entra documentation](https://learn.microsoft.com/en-us/entra/workload-id/workload-identity-federation) describes trusting tokens from an external identity provider, such as GitHub Actions, Kubernetes or SPIFFE and SPIRE, and exchanging them for Microsoft access tokens. The diagram is a generic illustration of that exchange.
 
 ```mermaid
 sequenceDiagram
@@ -26,7 +26,7 @@ sequenceDiagram
 
 - [29 March 2018](https://www.cncf.io/projects/spiffe/): SPIFFE and SPIRE accepted into the CNCF; the [SPIRE page](https://www.cncf.io/projects/spire/) carries the same entry.
 - [22 June 2020](https://www.cncf.io/projects/spiffe/): both projects reach the incubating stage ([SPIRE](https://www.cncf.io/projects/spire/)).
-- August 2022: graduation, on 23 August per the [SPIFFE page](https://www.cncf.io/projects/spiffe/) and 22 August per the [SPIRE page](https://www.cncf.io/projects/spire/).
+- August 2022: both projects graduate from the CNCF, on 23 August per the [SPIFFE page](https://www.cncf.io/projects/spiffe/) and 22 August per the [SPIRE page](https://www.cncf.io/projects/spire/).
 - The [SPIFFE overview](https://spiffe.io/docs/latest/spiffe-about/overview/) describes open-source standards for identifying software systems, using SVIDs.
 - [April 2025](https://www.rfc-editor.org/rfc/rfc9728): RFC 9728, OAuth 2.0 Protected Resource Metadata.
 - MCP authorization revisions, identified by date:
@@ -37,7 +37,7 @@ sequenceDiagram
 
 ## Microsoft Entra Agent ID
 
-[Agent identities](https://learn.microsoft.com/en-us/entra/agent-id/what-are-agent-identities) are identity accounts in Microsoft Entra ID for AI agents, separate from application, workforce and workload identities. An agent can request tokens to call services, act with access granted to its own identity, or act on behalf of a user. As of 2026-12, the documentation says Agent ID is available for all Microsoft Entra customers, and that extending Entra security features to agents requires Microsoft Agent 365. The page gives no announcement date, so none is shown.
+[Agent identities](https://learn.microsoft.com/en-us/entra/agent-id/what-are-agent-identities) are identity accounts in Microsoft Entra ID for AI agents, separate from application, workforce and workload identities. An agent can request tokens to call services, act with access granted to its own identity, or act on behalf of a user. As of 2026-12, the documentation says Agent ID is available for all Microsoft Entra customers, and that extending Entra security features to agents requires Microsoft Agent 365.
 
 ## Status as of 2026-12
 
