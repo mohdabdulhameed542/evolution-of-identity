@@ -26,8 +26,8 @@ sequenceDiagram
 - 1 November 2002: [SAML v1.0 approved as an OASIS Standard](https://www.oasis-open.org/standard/samlv1-0/), the first SAML release to reach that status.
 - 1 March 2005: [SAML 2.0 approved as an OASIS Standard](https://www.oasis-open.org/standard/saml/), the version behind the redirect flow above.
 - 5 December 2007: [OpenID Authentication 2.0 Final](https://openid.net/specs/openid-authentication-2_0.html).
-- 25 February 2014: [OpenID Connect Core 1.0](https://openid.net/specs/openid-connect-core-1_0-final.html), original Final, dated February 25, 2014.
-- 15 December 2023: [OpenID Connect Core 1.0 incorporating errata set 2](https://openid.net/specs/openid-connect-core-1_0.html), labelled Final and dated December 15, 2023.
+- 25 February 2014: [OpenID Connect Core 1.0](https://openid.net/specs/openid-connect-core-1_0-final.html), original Final.
+- 15 December 2023: [OpenID Connect Core 1.0 incorporating errata set 2](https://openid.net/specs/openid-connect-core-1_0.html), labelled Final.
 
 ## From identity to delegated access
 

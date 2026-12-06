@@ -74,7 +74,7 @@ timeline
 | 2012-10 | RFC 6750 bearer token usage | Defines how clients present OAuth 2.0 access tokens to resource servers. | [RFC 6750](https://www.rfc-editor.org/rfc/rfc6750) |
 | 2014-02-25 | OpenID Connect Core 1.0 original Final | Added an identity layer on top of OAuth 2.0. | [OpenID Connect Core original Final](https://openid.net/specs/openid-connect-core-1_0-final.html) |
 | 2014-10-09 | FIDO U2F 1.0 Proposed Standard | Hardware second factor with a separate key pair for each website. | [FIDO Alliance specifications](https://fidoalliance.org/specifications/download/) |
-| 2015-05 | RFC 7519 JWT | Compact claims representation that can be signed (JWS), encrypted (JWE) or unsecured; OpenID Connect ID tokens are signed JWTs. | [RFC 7519](https://www.rfc-editor.org/rfc/rfc7519) |
+| 2015-05 | RFC 7519 JWT | Compact claims representation that can be signed (JWS), encrypted (JWE) or unsecured; OpenID Connect ID tokens are JWTs and are normally signed. | [RFC 7519](https://www.rfc-editor.org/rfc/rfc7519) |
 | 2015-09 | RFC 7636 PKCE | Stops an intercepted authorization code from being redeemed by an attacker. | [RFC 7636](https://www.rfc-editor.org/rfc/rfc7636) |
 | 2015-09 | RFC 7643 SCIM Core Schema | Common user and group schema for provisioning across domains. | [RFC 7643](https://www.rfc-editor.org/rfc/rfc7643) |
 | 2015-09 | RFC 7644 SCIM Protocol | REST operations for creating and updating users across domains. | [RFC 7644](https://www.rfc-editor.org/rfc/rfc7644) |

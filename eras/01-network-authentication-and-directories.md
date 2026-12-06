@@ -17,7 +17,7 @@ sequenceDiagram
     C->>TGS: Request service ticket, present ticket-granting ticket
     TGS-->>C: Service ticket and service session key
     C->>S: Service ticket and authenticator encrypted with the session key
-    S-->>C: Client authenticated; the service's own policy decides access
+    S-->>C: Client authenticated (service policy decides access)
 ```
 
 ## Milestones
