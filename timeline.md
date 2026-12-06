@@ -74,7 +74,7 @@ timeline
 | 2012-10 | RFC 6750 bearer token usage | Defines how clients present OAuth 2.0 access tokens to resource servers. | [RFC 6750](https://www.rfc-editor.org/rfc/rfc6750) |
 | 2014-02-25 | OpenID Connect Core 1.0 original Final | Added an identity layer on top of OAuth 2.0. | [OpenID Connect Core original Final](https://openid.net/specs/openid-connect-core-1_0-final.html) |
 | 2014-10-09 | FIDO U2F 1.0 Proposed Standard | Hardware second factor with a separate key pair for each website. | [FIDO Alliance specifications](https://fidoalliance.org/specifications/download/) |
-| 2015-05 | RFC 7519 JWT | Compact claims representation that can be signed (JWS), encrypted (JWE) or unsecured; OpenID Connect ID tokens are JWTs and are normally signed. | [RFC 7519](https://www.rfc-editor.org/rfc/rfc7519) |
+| 2015-05 | RFC 7519 JWT | Compact claims representation that can be signed (JWS), encrypted (JWE) or unsecured; OpenID Connect ID tokens are JWTs and are normally signed. | [RFC 7519](https://www.rfc-editor.org/rfc/rfc7519), [OpenID Connect Core 1.0 section 2](https://openid.net/specs/openid-connect-core-1_0.html#IDToken) |
 | 2015-09 | RFC 7636 PKCE | Stops an intercepted authorization code from being redeemed by an attacker. | [RFC 7636](https://www.rfc-editor.org/rfc/rfc7636) |
 | 2015-09 | RFC 7643 SCIM Core Schema | Common user and group schema for provisioning across domains. | [RFC 7643](https://www.rfc-editor.org/rfc/rfc7643) |
 | 2015-09 | RFC 7644 SCIM Protocol | REST operations for creating and updating users across domains. | [RFC 7644](https://www.rfc-editor.org/rfc/rfc7644) |
@@ -95,7 +95,7 @@ timeline
 | 2025-03-26 | MCP authorization revision dated March 26 | Authorization became optional, with OAuth 2.1 draft 12 when used. | [MCP authorization 2025-03-26](https://modelcontextprotocol.io/specification/2025-03-26/basic/authorization) |
 | 2025-04 | RFC 9728 protected resource metadata | Lets a resource server advertise which authorization servers it trusts. | [RFC 9728](https://www.rfc-editor.org/rfc/rfc9728) |
 | 2025-06-18 | MCP authorization revision dated June 18 | MCP servers became OAuth resource servers; clients and authorization servers SHOULD support dynamic client registration. | [MCP authorization 2025-06-18](https://modelcontextprotocol.io/specification/2025-06-18/basic/authorization) |
-| 2025-07 | NIST SP 800-63 Revision 4 final | Adds syncable authenticators such as synced passkeys and wallet-based federation. | [NIST SP 800-63 Revision 4](https://pages.nist.gov/800-63-4/) |
+| 2025-07 | NIST SP 800-63 Revision 4 final | Incorporates the syncable authenticator guidance first published in April 2024 as SP 800-63Bsup1, a supplement to Revision 3, and adds wallet-based federation. | [NIST SP 800-63 Revision 4](https://pages.nist.gov/800-63-4/), [SP 800-63Bsup1](https://csrc.nist.gov/pubs/sp/800/63/b/sup1/final) |
 | 2025-07-31 | NIST SP 800-63B-4 final | Authenticator volume; supersedes the 2020 edition of SP 800-63B. | [NIST SP 800-63B-4](https://csrc.nist.gov/pubs/sp/800/63/b/4/final) |
 | 2025-11-25 | MCP authorization revision dated November 25 | Added client ID metadata documents; dynamic client registration changed from SHOULD to MAY alongside them. | [MCP authorization 2025-11-25](https://modelcontextprotocol.io/specification/2025-11-25/basic/authorization) |
 | 2026-07-28 | MCP specification revision dated July 28 | Current revision as of 2026-12; requests carry their own version. | [MCP specification 2026-07-28](https://modelcontextprotocol.io/specification/2026-07-28) |

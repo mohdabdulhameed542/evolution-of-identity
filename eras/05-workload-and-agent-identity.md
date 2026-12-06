@@ -4,7 +4,7 @@ Identity extended from people to software. Workloads got cryptographic identitie
 
 ## Workload identity federation
 
-A workload holds a token from an external identity provider and exchanges it for an access token from another provider. [RFC 8693](https://www.rfc-editor.org/rfc/rfc8693), OAuth 2.0 Token Exchange, standardises that request for tokens, including delegation and impersonation. The [Microsoft Entra documentation](https://learn.microsoft.com/en-us/entra/workload-id/workload-identity-federation) describes trusting tokens from an external identity provider, such as GitHub Actions, Kubernetes or SPIFFE and SPIRE, and exchanging them for Microsoft access tokens. The diagram is a generic illustration of that exchange.
+A workload holds a token from an external identity provider and exchanges it for an access token from another provider. [RFC 8693](https://www.rfc-editor.org/rfc/rfc8693), OAuth 2.0 Token Exchange, standardises that request for tokens, including delegation and impersonation. The [Microsoft Entra documentation](https://learn.microsoft.com/en-us/entra/workload-id/workload-identity-federation) describes trusting tokens from an external identity provider, such as GitHub Actions, Kubernetes or SPIFFE and SPIRE, and exchanging them for Microsoft access tokens. Entra does not use the RFC 8693 token-exchange grant for this; it uses the client credentials grant with the external token sent as `client_assertion`. The diagram is a generic illustration of that exchange.
 
 ```mermaid
 sequenceDiagram
