@@ -1,6 +1,6 @@
 # Era 3: web delegation
 
-OAuth and the specifications built around it, including token formats, client hardening, constrained devices and account provisioning, let an application act with limited access without receiving the user's password.
+OAuth and the specifications built around it, including token formats, client hardening and constrained devices, let an application act with limited access without receiving the user's password. SCIM, the account provisioning protocol listed here, is separate from OAuth, though its endpoints often accept OAuth bearer tokens.
 
 ## authorization code with PKCE
 

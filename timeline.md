@@ -85,7 +85,7 @@ timeline
 | 2019-08 | RFC 8628 device authorization grant | Sign-in for devices without a browser or keyboard. | [RFC 8628](https://www.rfc-editor.org/rfc/rfc8628) |
 | 2020-01 | RFC 8693 OAuth 2.0 token exchange | Standard way to swap one security token for another, with delegation and impersonation. | [RFC 8693](https://www.rfc-editor.org/rfc/rfc8693) |
 | 2020-06-22 | SPIFFE and SPIRE entered CNCF incubation | Both projects moved up a maturity stage two years after acceptance. | [CNCF SPIFFE](https://www.cncf.io/projects/spiffe/) |
-| 2020-10-20 | FIDO UAF 1.2 Proposed Standard | A UAF client or server states which release it implements: ps-20170202 or ps-20201020. | [FIDO Alliance specifications](https://fidoalliance.org/specifications/download/) |
+| 2020-10-20 | FIDO UAF 1.2 Proposed Standard | UAF messages carry the protocol version they use in the `upv` field of the operation header. | [FIDO Alliance specifications](https://fidoalliance.org/specifications/download/) |
 | 2021-06-15 | CTAP 2.1 Proposed Standard | Authenticator protocol that pairs with WebAuthn in FIDO2, identifier ps-20210615. | [FIDO Alliance specifications](https://fidoalliance.org/specifications/download/) |
 | 2022-05-05 | Passkey commitment by Apple Google Microsoft | Platform vendors backed multi-device FIDO credentials, called passkeys by some. | [FIDO Alliance announcement](https://fidoalliance.org/apple-google-and-microsoft-commit-to-expanded-support-for-fido-standard-to-accelerate-availability-of-passwordless-sign-ins/) |
 | 2022-08 | SPIFFE and SPIRE graduated from CNCF | CNCF graduation requires a security audit and adopters in production; both projects met it four years after acceptance. | [CNCF SPIFFE](https://www.cncf.io/projects/spiffe/) |
