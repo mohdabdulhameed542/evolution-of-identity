@@ -63,18 +63,18 @@ timeline
 | 2000-06 | RFC 2865 RADIUS | Replaced RFC 2138 as the RADIUS specification. | [RFC 2865](https://www.rfc-editor.org/rfc/rfc2865) |
 | 2002-11-01 | SAML 1.0 approved | First SAML release to reach OASIS Standard, 28 months before SAML 2.0. | [OASIS SAML v1.0](https://www.oasis-open.org/standard/samlv1-0/) |
 | 2005-03-01 | SAML 2.0 approved | Defines the browser redirect exchange a service provider implements to accept another organization's sign-ins. | [OASIS SAML](https://www.oasis-open.org/standard/saml/) |
-| 2005-07 | RFC 4120 Kerberos V5 | Clarified parts of RFC 1510 that needed fuller explanation. | [RFC 4120](https://www.rfc-editor.org/rfc/rfc4120) |
+| 2005-07 | RFC 4120 Kerberos V5 | Obsoleted RFC 1510 and moved encryption and checksum types out to RFC 3961, the framework RFC 3962 uses to add AES. | [RFC 4120](https://www.rfc-editor.org/rfc/rfc4120) |
 | 2005-12 | RFC 4226 HOTP | Counter-driven one-time codes, which TOTP later tied to the clock. | [RFC 4226](https://www.rfc-editor.org/rfc/rfc4226) |
 | 2006-06 | RFC 4510 LDAP road map | Lists which RFCs make up LDAP version 3, retiring RFC 2251 among others. | [RFC 4510](https://www.rfc-editor.org/rfc/rfc4510) |
 | 2007-12-05 | OpenID Authentication 2.0 Final | Final OpenID 2.0 protocol, six years ahead of OpenID Connect. | [OpenID Authentication 2.0](https://openid.net/specs/openid-authentication-2_0.html) |
 | 2008-05 | RFC 5280 Internet X.509 PKI profile | Internet certificate and CRL profile; records v2 in 1993 and basic v3 in June 1996. | [RFC 5280](https://www.rfc-editor.org/rfc/rfc5280) |
 | 2010-04 | RFC 5849 OAuth 1.0 | Let users grant third-party access without sharing passwords. | [RFC 5849](https://www.rfc-editor.org/rfc/rfc5849) |
-| 2011-05 | RFC 6238 TOTP | One-time codes derived from the clock instead of a counter. | [RFC 6238](https://www.rfc-editor.org/rfc/rfc6238) |
+| 2011-05 | RFC 6238 TOTP | HOTP with the counter set to the number of elapsed time steps instead of the number of authentication events. | [RFC 6238](https://www.rfc-editor.org/rfc/rfc6238) |
 | 2012-10 | RFC 6749 OAuth 2.0 | Obsoleted OAuth 1.0 with a framework of grant types. | [RFC 6749](https://www.rfc-editor.org/rfc/rfc6749) |
 | 2012-10 | RFC 6750 bearer token usage | Defines how clients present OAuth 2.0 access tokens to resource servers. | [RFC 6750](https://www.rfc-editor.org/rfc/rfc6750) |
 | 2014-02-25 | OpenID Connect Core 1.0 original Final | Added an identity layer on top of OAuth 2.0. | [OpenID Connect Core original Final](https://openid.net/specs/openid-connect-core-1_0-final.html) |
 | 2014-10-09 | FIDO U2F 1.0 Proposed Standard | Hardware second factor with a separate key pair for each website. | [FIDO Alliance specifications](https://fidoalliance.org/specifications/download/) |
-| 2015-05 | RFC 7519 JWT | Compact signed claims format used in OpenID Connect ID tokens. | [RFC 7519](https://www.rfc-editor.org/rfc/rfc7519) |
+| 2015-05 | RFC 7519 JWT | Compact claims representation that can be signed (JWS), encrypted (JWE) or unsecured; OpenID Connect ID tokens are signed JWTs. | [RFC 7519](https://www.rfc-editor.org/rfc/rfc7519) |
 | 2015-09 | RFC 7636 PKCE | Stops an intercepted authorization code from being redeemed by an attacker. | [RFC 7636](https://www.rfc-editor.org/rfc/rfc7636) |
 | 2015-09 | RFC 7643 SCIM Core Schema | Common user and group schema for provisioning across domains. | [RFC 7643](https://www.rfc-editor.org/rfc/rfc7643) |
 | 2015-09 | RFC 7644 SCIM Protocol | REST operations for creating and updating users across domains. | [RFC 7644](https://www.rfc-editor.org/rfc/rfc7644) |
