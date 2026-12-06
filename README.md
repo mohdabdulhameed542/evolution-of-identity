@@ -1,30 +1,12 @@
 # Evolution of Identity
 
-A cited timeline of how digital identity and authentication changed, from network authentication and directories to workload and agent identity. It is written for engineers new to the field. Every date and claim links inline to the page it came from. The timeline runs from 1988 ([X.509 first edition](https://www.itu.int/rec/T-REC-X.509)) to the 31 October 2026 OAuth 2.1 draft ([IETF datatracker](https://datatracker.ietf.org/doc/draft-ietf-oauth-v2-1/)).
+A cited timeline of how digital identity and authentication changed, from network authentication and directories to workload and agent identity. It is written for engineers new to the field. Each date and claim links inline to an official specification, standards body or vendor page. The timeline runs from 1988 ([X.509 first edition](https://www.itu.int/rec/T-REC-X.509)) to the 31 October 2026 OAuth 2.1 draft ([IETF datatracker](https://datatracker.ietf.org/doc/draft-ietf-oauth-v2-1/)).
 
 ## How to read
 
-- `timeline.md` has one diagram by year and a table of milestones. Each row gives the date, the milestone, a one-line reason it mattered, and the source.
-- The era pages go deeper on one period each. Read them in order, because each era builds on the previous one.
-- Many specifications are marked obsolete by their own source pages. The timeline records when each was published, not whether it is current.
-
-## Quickstart
-
-Nothing to install. No account, tenant or permissions are needed.
-
-1. Read [timeline.md](timeline.md).
-2. Read the era pages listed below.
-
-## Requirements and permissions
-
-Reading needs only repository access. The diagram needs a Markdown renderer with Mermaid timeline support, such as GitHub. To run the CI checks locally, install [lychee](https://github.com/lycheeverse/lychee) and [markdownlint-cli2](https://github.com/DavidAnson/markdownlint-cli2).
-
-## Design
-
-- One diagram and one table in `timeline.md`, kept in the same order.
-- One page per era under `eras/`, each citing its sources inline.
-- [docs/sources.md](docs/sources.md) lists every fact used, with the page it came from.
-- CI checks links with lychee and Markdown style with markdownlint-cli2. A passing link check does not prove a claim.
+- [timeline.md](timeline.md) has one diagram by year and a table of milestones: date, milestone, why it mattered, source.
+- The era pages go deeper on one period each and build on one another, so read them in order.
+- The timeline records when each specification was published, not whether it is still current. Many are obsolete.
 
 ## Contents
 
@@ -34,21 +16,15 @@ Reading needs only repository access. The diagram needs a Markdown renderer with
 4. [Strong authentication](eras/04-strong-authentication.md)
 5. [Workload and agent identity](eras/05-workload-and-agent-identity.md)
 
-## Sources and corrections
+## Structure
 
-- All source pages were fetched on 2026-12-06. Only items dated by a fetched page are included.
-- Where two sources disagree, the page says so. SPIFFE and SPIRE graduation dates differ by one day between the two CNCF pages.
-- To fix a date or claim, open an issue or pull request with a primary source. See [CONTRIBUTING.md](CONTRIBUTING.md).
+- One diagram and one table in `timeline.md`, listing the same milestones in the same order.
+- One page per era under `eras/`, each linking its sources inline.
+- [docs/sources.md](docs/sources.md) lists the source page behind each dated fact.
+- CI runs lychee for links and markdownlint-cli2 for style. See [CONTRIBUTING.md](CONTRIBUTING.md) to run them locally.
 
-## Limitations
+## Scope
 
-These items are left out because no fetched source confirmed their dates:
+Items still changing are marked "as of 2026-12" in the timeline. Not covered: CTSS passwords, early Unix password hashing, Active Directory with Windows 2000, OpenID 1.0 and FIDO UAF. Open research on some of these is in [ISSUES.md](ISSUES.md).
 
-- CTSS passwords
-- Early Unix password hashing, including the 1979 crypt paper
-- Active Directory launch
-- SAML 1.0
-- OpenID 1.0
-- FIDO U2F and UAF
-
-Open work on some of these is tracked in [ISSUES.md](ISSUES.md).
+To correct a date or claim, open an issue or pull request with the official page that states it.

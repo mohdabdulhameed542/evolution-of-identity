@@ -30,10 +30,10 @@ sequenceDiagram
 - October 2012: [RFC 6750, OAuth 2.0 Bearer Token Usage](https://www.rfc-editor.org/rfc/rfc6750).
 - May 2015: [RFC 7519, JSON Web Token (JWT)](https://www.rfc-editor.org/rfc/rfc7519).
 - September 2015: [RFC 7636, Proof Key for Code Exchange by OAuth Public Clients](https://www.rfc-editor.org/rfc/rfc7636).
-- September 2015: [RFC 7643, SCIM Core Schema](https://www.rfc-editor.org/rfc/rfc7643) and [RFC 7644, SCIM Protocol](https://www.rfc-editor.org/rfc/rfc7644). The titles are System for Cross-domain Identity Management. Both pages note later updates by RFC 9865 and RFC 9967.
+- September 2015: [RFC 7643, SCIM Core Schema](https://www.rfc-editor.org/rfc/rfc7643) and [RFC 7644, SCIM Protocol](https://www.rfc-editor.org/rfc/rfc7644). SCIM stands for System for Cross-domain Identity Management; both RFCs have later updates in RFC 9865 and RFC 9967.
 - August 2019: [RFC 8628, OAuth 2.0 Device Authorization Grant](https://www.rfc-editor.org/rfc/rfc8628).
 - September 2023: [RFC 9449, OAuth 2.0 Demonstrating Proof of Possession (DPoP)](https://www.rfc-editor.org/rfc/rfc9449).
-- 31 October 2026: [OAuth 2.1 is still an Internet-Draft](https://datatracker.ietf.org/doc/draft-ietf-oauth-v2-1/), draft-ietf-oauth-v2-1-17. The page says it would obsolete RFC 6749 and 6750, is not yet an RFC, and the working group milestone to submit to the IESG is December 2026.
+- 31 October 2026: [OAuth 2.1 is an Internet-Draft](https://datatracker.ietf.org/doc/draft-ietf-oauth-v2-1/), draft-ietf-oauth-v2-1-17. As of 2026-12 it would obsolete RFC 6749 and 6750 if approved, and the working group milestone to submit it to the IESG is December 2026.
 
 ## What the next era addressed
 

@@ -12,7 +12,7 @@
 - The timeline diagram and table use the same milestone and date precision.
 - If the source does not confirm the date, leave the timeline unchanged and record the research in the issue.
 
-## Verify the Active Directory launch
+## Date the Active Directory launch
 
 **Labels:** `good first issue`, `documentation`
 
@@ -22,19 +22,19 @@
 
 - A Microsoft primary source confirms the launch and its date.
 - The diagram and table contain matching entries, and the row cites that source.
-- If the date remains unconfirmed, leave the timeline unchanged and record the research in the issue.
+- If no Microsoft page dates the launch, leave the timeline unchanged and record the research in the issue.
 
-## Verify a FIDO U2F milestone
+## Date the FIDO UAF specification
 
 **Labels:** `good first issue`, `documentation`
 
-**Description:** Find a dated FIDO Alliance source for a U2F milestone. Name the event the source documents rather than assuming it was the first release.
+**Description:** The timeline covers U2F but not UAF. Find a FIDO Alliance page that states a UAF 1.0 publication or approval date, and add the milestone.
 
 **Acceptance criteria:**
 
-- A FIDO Alliance primary source names U2F and confirms the event and date.
-- The diagram and table contain matching entries, and the row cites that source.
-- If the event or date remains unconfirmed, leave the timeline unchanged and record the research in the issue.
+- A FIDO Alliance page names UAF and gives the date.
+- The diagram and table contain matching entries, and the row cites that page.
+- If no page dates it, leave the timeline unchanged and record the research in the issue.
 
 ## Draw a RADIUS exchange
 
