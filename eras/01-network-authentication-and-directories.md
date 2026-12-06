@@ -1,6 +1,6 @@
 # Era 1: network authentication and directories
 
-This era covers the directory and certificate standards, the Kerberos ticket protocol, LDAP and RADIUS. Authentication here happens inside one administrative domain, against a server the organization runs.
+Directory and certificate standards, the Kerberos ticket protocol, LDAP and RADIUS make up this era. Authentication here is mostly against a server the organization runs, with Kerberos realms able to trust one another.
 
 ## Kerberos ticket exchange
 
@@ -36,4 +36,4 @@ sequenceDiagram
 
 ## Where it led
 
-Every standard above assumes the user and the server share one administrative domain. Sign-in across organizational boundaries began with [SAML 1.0 on 1 November 2002](https://www.oasis-open.org/standard/samlv1-0/). See [02-federation.md](02-federation.md).
+RFC 1510 already defined cross-realm Kerberos authentication in 1993, but most of these standards authenticate users against a server in their own organization. [SAML 2.0, approved by OASIS in March 2005](https://www.oasis-open.org/standard/saml/), brought cross-organization sign-in to web browsers. See [02-federation.md](02-federation.md).

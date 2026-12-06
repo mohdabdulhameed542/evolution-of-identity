@@ -1,6 +1,6 @@
 # Era 2: federation
 
-This era covers standards where one party (the identity provider) authenticates the user and passes the result to another party (the relying party or service provider) in a different domain. The relying party does not hold the user's credentials.
+Federation standards split the work between two parties: one (the identity provider) authenticates the user and passes the result to another party (the relying party or service provider) in a different domain. The relying party does not hold the user's credentials.
 
 ## SP-initiated SAML redirect
 

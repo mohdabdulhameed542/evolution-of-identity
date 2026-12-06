@@ -24,8 +24,10 @@ sequenceDiagram
     B->>R: Start sign-in
     R-->>B: Fresh challenge
     B->>A: Get assertion for this origin
-    A-->>B: Signature over challenge
-    B->>R: Send signed assertion
+    A-->>B: Signature over authenticatorData and SHA-256 of clientDataJSON
+    B->>R: Send authenticatorData, clientDataJSON and signature
+    R->>R: Check challenge and origin inside clientDataJSON
+    R->>R: Check rpIdHash in authenticatorData against SHA-256 of the RP ID
     R->>R: Verify signature with stored public key
 ```
 

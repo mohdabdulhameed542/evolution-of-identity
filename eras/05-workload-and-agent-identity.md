@@ -45,10 +45,10 @@ sequenceDiagram
 
 ## Open problems
 
-These are the author's assessment, not statements from the cited pages.
+Three problems remain open for agents acting on behalf of users.
 
-- Agent delegation: an agent acts for a user and may call other agents or tools. MCP scope step-up and resource indicators scope access, but no cited page defines a standard way to express a multi-hop chain of who delegated what to whom.
-- Audit: a resource server sees an access token, not the reasoning or the full chain behind a request. Tying a logged action to a user, an agent identity and a request purpose is not settled by anything cited here.
+- Agent delegation: an agent acts for a user and may call other agents or tools. [RFC 8693 section 4.1](https://www.rfc-editor.org/rfc/rfc8693#section-4.1) defines nested `act` claims that record successive actors, but a nested claim names who acted, not what authority each hop received. MCP scope step-up and resource indicators narrow access at the resource; recording the authority granted at each hop remains open.
+- Audit: a resource server sees an access token, not the reasoning or the full chain behind a request. Tying a logged action to a user, an agent identity and a request purpose is left to each deployment to build.
 - Revocation: stopping a running agent means revoking its tokens, credentials and any downstream grants. Short token lifetimes and sender-constrained tokens such as [DPoP (RFC 9449, September 2023)](https://www.rfc-editor.org/rfc/rfc9449) narrow the window, but how revocation propagates across delegated hops is open.
 
 Workload identity moved from long-lived secrets toward short-lived identities and token exchange across trust domains. Agent identity is on the same path, and MCP authorization changed three times between March and November 2025.

@@ -1,6 +1,6 @@
 # Evolution of Identity
 
-A cited timeline of how digital identity and authentication changed, from network authentication and directories to workload and agent identity. It is written for engineers new to the field. Each date and claim links inline to an official specification, standards body or vendor page. The timeline runs from 1988 ([X.509 first edition](https://www.itu.int/rec/T-REC-X.509)) to the 31 October 2026 OAuth 2.1 draft ([IETF datatracker](https://datatracker.ietf.org/doc/draft-ietf-oauth-v2-1/)).
+A cited timeline of how digital identity and authentication changed, from network authentication and directories to workload and agent identity. It is written for engineers new to the field. Each date and claim links inline to an official specification, standards body or vendor page. The timeline opens with the 1988 [MIT Kerberos dialogue](https://web.mit.edu/kerberos/dialogue.html) and runs to the 31 October 2026 OAuth 2.1 draft ([IETF datatracker](https://datatracker.ietf.org/doc/draft-ietf-oauth-v2-1/)).
 
 ## How to read
 

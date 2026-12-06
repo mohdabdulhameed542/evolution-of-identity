@@ -1,6 +1,6 @@
 # Era 3: web delegation
 
-This era covers OAuth and the specifications built around it: token formats, client hardening, constrained devices and account provisioning. The goal is to let an application act with limited access without receiving the user's password.
+OAuth and the specifications built around it, including token formats, client hardening, constrained devices and account provisioning, let an application act with limited access without receiving the user's password.
 
 ## authorization code with PKCE
 
