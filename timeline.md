@@ -98,8 +98,8 @@ timeline
 | 2025-07 | NIST SP 800-63 Revision 4 final | Adds syncable authenticators such as synced passkeys and wallet-based federation. | [NIST SP 800-63 Revision 4](https://pages.nist.gov/800-63-4/) |
 | 2025-07-31 | NIST SP 800-63B-4 final | Authenticator volume; supersedes the 2020 edition of SP 800-63B. | [NIST SP 800-63B-4](https://csrc.nist.gov/pubs/sp/800/63/b/4/final) |
 | 2025-11-25 | MCP authorization revision dated November 25 | Added client ID metadata documents; dynamic client registration changed from SHOULD to MAY alongside them. | [MCP authorization 2025-11-25](https://modelcontextprotocol.io/specification/2025-11-25/basic/authorization) |
-| 2026-07-28 | MCP specification revision dated July 28 | Current revision as of 2026-12; requests carry their own version. | [MCP versioning](https://modelcontextprotocol.io/specification/versioning) |
-| 2026-10-31 | OAuth 2.1 Internet-Draft revision 17 | Would obsolete RFCs 6749 and 6750; still a draft as of 2026-12. | [IETF OAuth 2.1 draft](https://datatracker.ietf.org/doc/draft-ietf-oauth-v2-1/) |
+| 2026-07-28 | MCP specification revision dated July 28 | Current revision as of 2026-12; requests carry their own version. | [MCP specification 2026-07-28](https://modelcontextprotocol.io/specification/2026-07-28) |
+| 2026-10-31 | OAuth 2.1 Internet-Draft revision 17 | Would obsolete RFCs 6749 and 6750; still a draft as of 2026-12. | [draft-ietf-oauth-v2-1-17](https://datatracker.ietf.org/doc/html/draft-ietf-oauth-v2-1-17) |
 
 ## Still evolving, as of 2026-12
 

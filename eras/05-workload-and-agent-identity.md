@@ -33,7 +33,7 @@ sequenceDiagram
   - [2025-03-26](https://modelcontextprotocol.io/specification/2025-03-26/basic/authorization): authorization is optional. Implementations follow OAuth 2.1 draft 12, PKCE is required, and RFC 8414 metadata and RFC 7591 dynamic registration are specified.
   - [2025-06-18](https://modelcontextprotocol.io/specification/2025-06-18/basic/authorization): the MCP server is an OAuth resource server, with RFC 9728 Protected Resource Metadata and RFC 8707 resource indicators required.
   - [2025-11-25](https://modelcontextprotocol.io/specification/2025-11-25/basic/authorization): adds OAuth Client ID Metadata Documents (draft 00), makes dynamic registration optional, and adds OpenID Connect Discovery and scope step-up.
-  - [2026-07-28](https://modelcontextprotocol.io/specification/versioning): the current revision as of 2026-12.
+  - [2026-07-28](https://modelcontextprotocol.io/specification/2026-07-28): the current revision as of 2026-12.
 
 ## Microsoft Entra Agent ID
 
@@ -41,7 +41,7 @@ sequenceDiagram
 
 ## Status as of 2026-12
 
-[OAuth 2.1](https://datatracker.ietf.org/doc/draft-ietf-oauth-v2-1/) is an Internet-Draft (draft-ietf-oauth-v2-1-17, 31 October 2026), not an RFC, with a working group milestone to submit it to the IESG in December 2026. The MCP revisions that reference OAuth 2.1 therefore reference a draft.
+[OAuth 2.1](https://datatracker.ietf.org/doc/html/draft-ietf-oauth-v2-1-17) is an Internet-Draft (draft-ietf-oauth-v2-1-17, 31 October 2026), not an RFC, with a working group milestone to submit it to the IESG in December 2026. The MCP revisions that reference OAuth 2.1 therefore reference a draft.
 
 ## Open problems
 

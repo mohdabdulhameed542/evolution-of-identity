@@ -35,7 +35,7 @@ sequenceDiagram
 - January 2020: [RFC 8693, OAuth 2.0 Token Exchange](https://www.rfc-editor.org/rfc/rfc8693), which lets a client ask an authorization server for a new security token, including for delegation and impersonation.
 - September 2023: [RFC 9449, OAuth 2.0 Demonstrating Proof of Possession (DPoP)](https://www.rfc-editor.org/rfc/rfc9449).
 - January 2025: [RFC 9700, Best Current Practice for OAuth 2.0 Security](https://www.rfc-editor.org/rfc/rfc9700), BCP 240. It updates the security advice in RFCs 6749, 6750 and 6819.
-- 31 October 2026: [OAuth 2.1 is an Internet-Draft](https://datatracker.ietf.org/doc/draft-ietf-oauth-v2-1/), draft-ietf-oauth-v2-1-17. As of 2026-12 it would obsolete RFC 6749 and 6750 if approved, and the working group milestone to submit it to the IESG is December 2026.
+- 31 October 2026: [OAuth 2.1 is an Internet-Draft](https://datatracker.ietf.org/doc/html/draft-ietf-oauth-v2-1-17), draft-ietf-oauth-v2-1-17. As of 2026-12 it would obsolete RFC 6749 and 6750 if approved, and the working group milestone to submit it to the IESG is December 2026.
 
 ## Related eras
 

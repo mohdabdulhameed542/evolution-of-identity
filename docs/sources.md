@@ -37,7 +37,7 @@ The source page behind each dated fact in the timeline and era pages, grouped by
 - 2023-09, RFC 9449, DPoP. <https://www.rfc-editor.org/rfc/rfc9449>
 - 2025-01, RFC 9700, Best Current Practice for OAuth 2.0 Security, BCP 240; updates RFCs 6749, 6750 and 6819. <https://www.rfc-editor.org/rfc/rfc9700>
 - 2025-04, RFC 9728, Protected Resource Metadata. <https://www.rfc-editor.org/rfc/rfc9728>
-- 2026-10-31, draft-ietf-oauth-v2-1-17: would obsolete RFC 6749 and RFC 6750, not an RFC, working group milestone to submit to the IESG in December 2026. <https://datatracker.ietf.org/doc/draft-ietf-oauth-v2-1/>
+- 2026-10-31, draft-ietf-oauth-v2-1-17: would obsolete RFC 6749 and RFC 6750, not an RFC, working group milestone to submit to the IESG in December 2026. <https://datatracker.ietf.org/doc/html/draft-ietf-oauth-v2-1-17>
 
 ## Strong authentication
 
